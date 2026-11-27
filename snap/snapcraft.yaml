@@ -25,7 +25,7 @@ description: |
 license: MIT
 grade: stable
 confinement: strict
-website: https://ghgrab.readthedocs.io/
+website: https://ghgrab.readthedocs.io/en/latest/
 source-code:
   - https://github.com/abhixdd/ghgrab
   - https://github.com/sidalit/ghgrab-snap
