@@ -9,19 +9,19 @@ description: |
   release assets without cloning. Its agent commands print JSON for scripts,
   and it can run as an MCP server for coding assistants.
 
-  **Examples**
+  **Getting started**
+
+  Start the interface, open a repository, download a release or list files as
+  JSON:
 
      ghgrab
      ghgrab https://github.com/rust-lang/rust --cwd
      ghgrab rel sharkdp/bat --extract --out ./bat
      ghgrab agent tree https://github.com/rust-lang/rust
 
-  **File access**
+  **Access**
 
-  ghgrab saves downloads in your home directory. To also save to USB drives
-  and other removable media (/media, /mnt), run:
-
-     sudo snap connect ghgrab:removable-media
+  ghgrab saves downloads in your home directory.
 license: MIT
 grade: stable
 confinement: strict
